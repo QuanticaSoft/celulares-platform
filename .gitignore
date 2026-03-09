@@ -1,0 +1,25 @@
+# Node
+node_modules/
+dist/
+*.log
+
+# Entorno
+.env
+!.env.example
+
+# Uploads
+backend-api/uploads/
+
+# Flutter
+frontend-mobile/.dart_tool/
+frontend-mobile/build/
+frontend-mobile/.flutter-plugins
+frontend-mobile/.flutter-plugins-dependencies
+frontend-mobile/.packages
+frontend-mobile/pubspec.lock
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+.DS_Store
