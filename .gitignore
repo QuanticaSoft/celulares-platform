@@ -1,16 +1,19 @@
-# Node
+# ─── Node ─────────────────────────────────────────────────────────────────────
 node_modules/
 dist/
 *.log
+npm-debug.log*
 
-# Entorno
+# ─── Entorno (nunca subir secretos) ──────────────────────────────────────────
 .env
+.env.local
+.env.*.local
 !.env.example
 
-# Uploads
+# ─── Backend uploads ──────────────────────────────────────────────────────────
 backend-api/uploads/
 
-# Flutter
+# ─── Flutter ──────────────────────────────────────────────────────────────────
 frontend-mobile/.dart_tool/
 frontend-mobile/build/
 frontend-mobile/.flutter-plugins
@@ -18,8 +21,23 @@ frontend-mobile/.flutter-plugins-dependencies
 frontend-mobile/.packages
 frontend-mobile/pubspec.lock
 
-# IDEs
+# ─── Android ──────────────────────────────────────────────────────────────────
+frontend-mobile/android/local.properties
+frontend-mobile/android/.gradle/
+frontend-mobile/android/key.properties
+*.keystore
+*.jks
+
+# ─── iOS ──────────────────────────────────────────────────────────────────────
+frontend-mobile/ios/Pods/
+frontend-mobile/ios/.symlinks/
+frontend-mobile/ios/Flutter/Flutter.framework
+frontend-mobile/ios/Flutter/Flutter.podspec
+frontend-mobile/ios/Runner/GeneratedPluginRegistrant.*
+
+# ─── IDEs ─────────────────────────────────────────────────────────────────────
 .idea/
 .vscode/
 *.swp
 .DS_Store
+Thumbs.db
